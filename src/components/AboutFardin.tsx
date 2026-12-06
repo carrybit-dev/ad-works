@@ -20,7 +20,7 @@ export default function AboutFardin() {
             />
             <div className="relative rounded-[2rem] overflow-hidden border border-white/15 shadow-2xl">
               <Image
-                src="/fardin-tareque.png"
+                src="/fardin-tareque.webp"
                 alt="Fardin Tareque, founder of Fardin Ad Works"
                 width={640}
                 height={640}

@@ -20,7 +20,7 @@ export default function Hero({ onOpenBooking }: HeroProps) {
             {/* Founder chip — real face above the fold */}
             <div className="flex items-center gap-3 mb-6 animate-fadeIn">
               <Image
-                src="/fardin-tareque.png"
+                src="/fardin-tareque.webp"
                 alt="Fardin Tareque"
                 width={96}
                 height={96}
@@ -40,7 +40,7 @@ export default function Hero({ onOpenBooking }: HeroProps) {
 
             {/* Headline */}
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.08] mb-6">
-              Turn Quiet YouTube Uploads Into{' '}
+              YouTube Video Promotion That Turns Quiet Uploads Into{' '}
               <span className="bg-gradient-to-r from-white via-slate-100 to-[#FF8A66] bg-clip-text text-transparent">
                 Compounding Real Audiences.
               </span>

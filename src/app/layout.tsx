@@ -100,6 +100,60 @@ export default function RootLayout({
         url: 'https://www.fardintareque.com/#audit',
       },
       {
+        '@type': 'FAQPage',
+        '@id': 'https://www.fardintareque.com/#faq',
+        mainEntity: [
+          {
+            '@type': 'Question',
+            name: 'Are these views 100% safe for my YouTube channel and monetization?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Yes, 100%. We run official in-feed Google Video Discovery ads directly through our agency Google Ads MCC account. Because Alphabet owns both YouTube and Google Ads, this is the exact promotional mechanism used by major studios, record labels, and verified brands. It carries zero strike or demonetization risk.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Will this hurt my audience retention or watch time percentage?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'No. Unlike bot views that bounce within seconds, Google Ads discovery ads display your thumbnail to real users who choose to click and watch based on genuine interest. While overall engagement rate naturally moderates as audience scales, watch duration remains healthy and signals the recommendation algorithm.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Do you need login access or permissions to my YouTube channel?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Never. We only need the public URL of the YouTube video you want to promote. We configure all audience demographics, keywords, and placements externally inside Google Ads.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'How quickly does a campaign start after booking?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Once you submit your video link and package, campaigns are set up and submitted for Google review within 12 to 24 hours. Once approved by Google (typically 4-12 hours), real niche-matched viewers begin watching immediately.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Can I target specific countries or demographic niches?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Yes! We customize targeting based on your channel niche, language, and audience profile (e.g. US, UK, Canada, Australia, or worldwide). You can specify target locations and competitor channels when submitting your video.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Can I order through Fiverr instead of booking directly?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: "Yes. The same three packages are listed on our Fiverr gig with Fiverr's buyer protection. You get the exact same Google Ads campaign either way. Booking direct just skips the marketplace fee.",
+            },
+          },
+        ],
+      },
+      {
         '@type': 'Product',
         name: 'YouTube In-Feed Discovery Promotion',
         description:

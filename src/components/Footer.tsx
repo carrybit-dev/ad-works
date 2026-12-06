@@ -86,6 +86,9 @@ export default function Footer({ onOpenBooking }: FooterProps) {
               <li><a href="#proofs" className="hover:text-white transition-colors">16 Case Studies</a></li>
               <li><a href="#why-us" className="hover:text-white transition-colors">Architecture Engine</a></li>
               <li><a href="#tracker" className="hover:text-white transition-colors">Live Order Tracker</a></li>
+              <li><Link href="/promote-youtube-video" className="hover:text-white transition-colors">Promote Your YouTube Video</Link></li>
+              <li><Link href="/youtube-promotion-service" className="hover:text-white transition-colors">YouTube Promotion Service</Link></li>
+              <li><Link href="/blog" className="hover:text-white transition-colors">Blog</Link></li>
             </ul>
           </div>
 
