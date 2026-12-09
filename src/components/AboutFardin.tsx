@@ -5,7 +5,7 @@ import { User } from 'lucide-react';
 const stats = [
   { value: '2022', label: 'Running ads since' },
   { value: '300+', label: 'Videos promoted' },
-  { value: '100%', label: 'Real views, no bots' },
+  { value: 'Real viewers', label: 'via Google Ads, no bots or click farms' },
 ];
 
 export default function AboutFardin() {

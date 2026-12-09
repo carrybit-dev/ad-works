@@ -5,7 +5,7 @@ import ContentPage, { ContentSection } from '@/components/ContentPage';
 export const metadata: Metadata = {
   title: 'YouTube Promotion Service for Creators',
   description:
-    'A YouTube promotion service that runs real Google Ads for creators. Targeted in-feed discovery campaigns, 100 percent monetization safe, no channel access needed. Packages from $20.',
+    'A YouTube promotion service that runs real Google Ads for creators. Targeted in-feed discovery campaigns, Google Ads policy-compliant, no channel access needed. Packages from $20.',
   alternates: {
     canonical: 'https://www.fardintareque.com/youtube-promotion-service',
   },

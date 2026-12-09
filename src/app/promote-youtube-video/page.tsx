@@ -6,7 +6,7 @@ import { caseStudies } from '@/data/caseStudies';
 export const metadata: Metadata = {
   title: 'Promote Your YouTube Video with Real Google Ads',
   description:
-    'Promote your YouTube video with real Google Ads in-feed discovery campaigns. Real viewers, no bots, 100 percent monetization safe. Packages from $20.',
+    'Promote your YouTube video with real Google Ads in-feed discovery campaigns. Real viewers, no bots. Google Ads policy-compliant. Packages from $20.',
   alternates: {
     canonical: 'https://www.fardintareque.com/promote-youtube-video',
   },
@@ -24,7 +24,7 @@ export default function PromoteYouTubeVideoPage() {
         { href: '/youtube-promotion-service', label: 'YouTube Promotion Service for Creators' },
         { href: '/blog/how-google-ads-youtube-promotion-works', label: 'How Google Ads YouTube Promotion Actually Works' },
         { href: '/blog/how-to-pick-which-video-to-promote', label: 'How to Pick Which Video to Promote' },
-        { href: '/#proofs', label: 'See all 16 verified case studies' },
+        { href: '/#proofs', label: 'See all 15 verified case studies' },
       ]}
     >
       <ContentSection heading="How it works">
@@ -35,8 +35,8 @@ export default function PromoteYouTubeVideoPage() {
           </li>
           <li>
             <strong className="text-white">I launch your campaign.</strong> I set up a targeted
-            Google Ads campaign for your video by hand. Real viewers, no bots, fully safe for
-            monetization.
+            Google Ads campaign for your video by hand. Real viewers, no bots, Google Ads
+            policy-compliant.
           </li>
           <li>
             <strong className="text-white">Watch it grow.</strong> Follow live progress in your
@@ -101,7 +101,8 @@ export default function PromoteYouTubeVideoPage() {
           Yes. The views come from official in-feed Google Video Discovery ads, run through a
           Google Ads MCC account. Because Alphabet owns both YouTube and Google Ads, this is
           the same promotional mechanism major studios, record labels, and verified brands use.
-          It carries zero strike or demonetization risk, and every view is a real person who
+          It is delivered through Google&apos;s official ad network, the same method brands and
+          labels use. No fake traffic, no bots, and every view is a real person who
           chose to click your thumbnail.
         </p>
         <p>

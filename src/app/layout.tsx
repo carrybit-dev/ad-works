@@ -5,18 +5,18 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://www.fardintareque.com'),
   applicationName: 'Fardin Ad Works',
   title: {
-    default: 'Fardin Ad Works | Targeted YouTube Video Promotion',
+    default: 'YouTube Video Promotion via Google Ads | Fardin Ad Works',
     template: '%s | Fardin Ad Works',
   },
   description:
-    'Laser-focused Google Ads campaigns driving authentic, retention-backed views, watch hours, and subscribers for creators. 100% YouTube TOS safe.',
+    'Real viewers for your YouTube videos through targeted Google Ads. Plans from $20, 300+ videos promoted, refund policy included.',
   alternates: {
     canonical: 'https://www.fardintareque.com',
   },
   openGraph: {
-    title: 'Fardin Ad Works | Targeted YouTube Video Promotion',
+    title: 'YouTube Video Promotion via Google Ads | Fardin Ad Works',
     description:
-      'Laser-focused Google Ads campaigns driving authentic, retention-backed views, watch hours, and subscribers for creators.',
+      'Real viewers for your YouTube videos through targeted Google Ads. Plans from $20, 300+ videos promoted, refund policy included.',
     url: 'https://www.fardintareque.com',
     siteName: 'Fardin Ad Works',
     locale: 'en_US',
@@ -24,9 +24,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Fardin Ad Works | Targeted YouTube Video Promotion',
+    title: 'YouTube Video Promotion via Google Ads | Fardin Ad Works',
     description:
-      'Laser-focused Google Ads campaigns driving authentic, retention-backed views, watch hours, and subscribers for creators.',
+      'Real viewers for your YouTube videos through targeted Google Ads. Plans from $20, 300+ videos promoted, refund policy included.',
   },
   verification: {
     google: 'XHzngwsD8b7azaYV9DYJjhCUTEtDKELwCI1UUwVjrqU',
@@ -105,10 +105,10 @@ export default function RootLayout({
         mainEntity: [
           {
             '@type': 'Question',
-            name: 'Are these views 100% safe for my YouTube channel and monetization?',
+            name: 'Are these views safe for my channel and monetization?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Yes, 100%. We run official in-feed Google Video Discovery ads directly through our agency Google Ads MCC account. Because Alphabet owns both YouTube and Google Ads, this is the exact promotional mechanism used by major studios, record labels, and verified brands. It carries zero strike or demonetization risk.',
+              text: 'Campaigns run as official Google Ads in-feed video discovery ads, the same promotion tool used by brands, labels, and studios. Views come from real people who choose to click your video; there are no bots or click farms. No tactic can be guaranteed against future policy changes, so I keep campaigns within Google Ads and YouTube policies, and you can watch every metric live in your own YouTube Studio.',
             },
           },
           {
@@ -152,6 +152,19 @@ export default function RootLayout({
             },
           },
         ],
+      },
+      {
+        '@type': 'Service',
+        '@id': 'https://www.fardintareque.com/#service',
+        name: 'YouTube Video Promotion via Google Ads',
+        serviceType: 'YouTube Video Promotion',
+        provider: {
+          '@id': 'https://www.fardintareque.com/#organization',
+        },
+        areaServed: 'Worldwide',
+        url: 'https://www.fardintareque.com',
+        description:
+          'Real viewers for your YouTube videos through targeted Google Ads in-feed discovery campaigns. Plans from $20.',
       },
       {
         '@type': 'Product',

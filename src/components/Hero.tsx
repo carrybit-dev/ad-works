@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Image from 'next/image';
-import { ArrowRight, ShieldCheck, CheckCircle2, Sparkles } from 'lucide-react';
+import { ArrowRight, ShieldCheck, CheckCircle2, Sparkles, Clock } from 'lucide-react';
 import StudioMockup from './StudioMockup';
 
 interface HeroProps {
@@ -35,20 +35,20 @@ export default function Hero({ onOpenBooking }: HeroProps) {
             {/* Top eyebrow badge */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FF4229]/10 border border-[#FF4229]/30 text-[#FFA58A] font-mono text-xs mb-6 backdrop-blur-md animate-fadeIn">
               <Sparkles className="w-3.5 h-3.5 text-[#FF6647]" />
-              <span>Google Ads Discovery Architecture · Active Slots Open</span>
+              <span>Google Ads Video Discovery · Slots Open</span>
             </div>
 
             {/* Headline */}
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.08] mb-6">
-              YouTube Video Promotion That Turns Quiet Uploads Into{' '}
+              Get Your YouTube Video in Front of{' '}
               <span className="bg-gradient-to-r from-white via-slate-100 to-[#FF8A66] bg-clip-text text-transparent">
-                Compounding Real Audiences.
+                Real Viewers in Your Niche.
               </span>
             </h1>
 
             {/* Subheadline */}
             <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mb-8">
-              We run short, laser-focused Google Ads discovery campaigns that deliver genuine, niche-matched viewers to your YouTube videos — so your views, watch time, and algorithmic recommendations actually hold up after the campaign ends.
+              I run targeted Google Ads discovery campaigns that place your video next to the top videos in your genre, so real people click, watch, and give YouTube a reason to recommend you.
             </p>
 
             {/* CTAs */}
@@ -65,7 +65,7 @@ export default function Hero({ onOpenBooking }: HeroProps) {
                 href="#proofs"
                 className="flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-white/5 border border-white/10 text-white font-semibold text-base hover:bg-white/10 hover:border-white/20 transition-all backdrop-blur-md"
               >
-                <span>See Recent Real Proofs</span>
+                <span>See Real Results</span>
               </a>
             </div>
 
@@ -73,15 +73,19 @@ export default function Hero({ onOpenBooking }: HeroProps) {
             <div className="w-full pt-6 border-t border-white/10 grid grid-cols-2 sm:flex sm:items-center gap-4 sm:gap-6 text-xs text-slate-400 font-mono">
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>5+ Years Experience</span>
+                <span>4+ Years Running Ads</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>300+ Delivered Runs</span>
+                <span>300+ Videos Promoted</span>
               </div>
               <div className="flex items-center gap-2 col-span-2 sm:col-span-1">
                 <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>100% Monetization Safe</span>
+                <span>Google Ads Policy-Compliant</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <Clock className="w-4 h-4 text-emerald-400 shrink-0" />
+                <span>3–30 Day Delivery</span>
               </div>
             </div>
           </div>

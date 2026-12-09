@@ -1,23 +1,16 @@
 'use client';
 
-import React, { useState } from 'react';
+import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Copy, Check, Mail, ArrowRight } from 'lucide-react';
+import { Mail, ArrowRight } from 'lucide-react';
+import { FIVERR_GIG_URL } from '@/data/links';
 
 interface FooterProps {
   onOpenBooking: (pkg?: string) => void;
 }
 
 export default function Footer({ onOpenBooking }: FooterProps) {
-  const [copied, setCopied] = useState(false);
-
-  const handleCopyEmail = () => {
-    navigator.clipboard.writeText('contact@fardintareque.com');
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2200);
-  };
-
   return (
     <footer className="bg-[#05070B] border-t border-white/10 pt-16 pb-12 relative z-10">
       <div className="max-w-[1240px] mx-auto px-4 sm:px-6">
@@ -28,10 +21,10 @@ export default function Footer({ onOpenBooking }: FooterProps) {
           
           <div className="max-w-xl text-center lg:text-left z-10">
             <h3 className="text-2xl sm:text-3xl font-extrabold text-white mb-2">
-              Ready to Amplify Your Next Upload?
+              Ready to Get More Eyes on Your Next Upload?
             </h3>
             <p className="text-sm text-slate-300">
-              Send your video link, select your target niche, and let our Google Ads discovery engine deliver authentic watch time.
+              Send your video link and niche. I&apos;ll reply within 12–24 hours with a plan.
             </p>
           </div>
 
@@ -43,13 +36,15 @@ export default function Footer({ onOpenBooking }: FooterProps) {
               <span>Start a Campaign</span>
               <ArrowRight className="w-4 h-4" />
             </button>
-            <button
-              onClick={handleCopyEmail}
-              className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/5 border border-white/10 hover:bg-white/10 text-white font-mono text-xs flex items-center justify-center gap-2 transition-colors"
+            <a
+              href={FIVERR_GIG_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white/5 border border-white/10 hover:bg-white/10 text-white font-semibold text-sm flex items-center justify-center gap-2 transition-colors"
             >
-              {copied ? <Check className="w-4 h-4 text-emerald-400" /> : <Copy className="w-4 h-4" />}
-              <span>{copied ? 'Email Copied!' : 'Copy Email'}</span>
-            </button>
+              <span>Message on Fiverr</span>
+              <ArrowRight className="w-4 h-4" />
+            </a>
           </div>
         </div>
 
@@ -83,7 +78,7 @@ export default function Footer({ onOpenBooking }: FooterProps) {
             </h4>
             <ul className="space-y-2.5 text-xs text-slate-400">
               <li><a href="#pricing" className="hover:text-white transition-colors">Campaign Packages</a></li>
-              <li><a href="#proofs" className="hover:text-white transition-colors">16 Case Studies</a></li>
+              <li><a href="#proofs" className="hover:text-white transition-colors">15 Case Studies</a></li>
               <li><a href="#why-us" className="hover:text-white transition-colors">Architecture Engine</a></li>
               <li><a href="#tracker" className="hover:text-white transition-colors">Live Order Tracker</a></li>
               <li><Link href="/promote-youtube-video" className="hover:text-white transition-colors">Promote Your YouTube Video</Link></li>

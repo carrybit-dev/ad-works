@@ -7,25 +7,25 @@ export default function GrowthEngine() {
   const pillars = [
     {
       num: '01 / TARGETING',
-      title: 'Laser Niche Matching',
+      title: 'Matched to Your Niche',
       desc: 'We position your video as an in-feed discovery ad alongside videos from top competitors in your genre. No generic bot clicks — only people who actively search and browse your topic.',
       icon: Target,
     },
     {
       num: '02 / RETENTION',
-      title: 'Retention-First Optimization',
+      title: 'Viewers Who Actually Watch',
       desc: 'Because viewers deliberately click your thumbnail, audience watch session time stays healthy. This sends positive algorithmic signals to YouTube, unlocking organic Browse and Suggested views.',
       icon: Activity,
     },
     {
       num: '03 / SAFETY',
-      title: '100% YouTube & AdSense Safe',
-      desc: 'All views originate directly from Alphabet’s verified Google Ads network. Zero risk of demonetization, channel strikes, or bot scrubbing — fully eligible for YouTube Partner Program milestones.',
+      title: 'Official Google Ads Delivery',
+      desc: 'Delivered through Google\u2019s official ad network, the same method brands and labels use. No fake traffic, no bots.',
       icon: ShieldCheck,
     },
     {
       num: '04 / VERIFICATION',
-      title: 'Unedited Studio Proof',
+      title: 'Track It in Your Own Studio',
       desc: 'You track all metrics inside your own YouTube Studio dashboard in real-time. Full transparency on traffic source attribution, watch hours, and subscriber conversions.',
       icon: LineChart,
     },
@@ -41,7 +41,7 @@ export default function GrowthEngine() {
             <span>07 · ALGORITHMIC ARCHITECTURE</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
-            Why Our Growth <span className="bg-gradient-to-r from-emerald-300 to-emerald-500 bg-clip-text text-transparent">Holds Up Long-Term</span>
+            Why These Views <span className="bg-gradient-to-r from-emerald-300 to-emerald-500 bg-clip-text text-transparent">Hold Up</span>
           </h2>
           <p className="text-sm sm:text-base text-slate-300">
             Cheap click farms and fake views get penalized by YouTube’s AI. Here is the 4-pillar Google Ads system we use to build lasting creator channels.

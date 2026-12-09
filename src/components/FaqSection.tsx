@@ -5,12 +5,23 @@ import { HelpCircle, ChevronDown } from 'lucide-react';
 import { FIVERR_GIG_URL } from '@/data/links';
 
 export default function FaqSection() {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
+  const [openIndices, setOpenIndices] = useState<Set<number>>(
+    () => new Set([0, 1, 2, 3, 4, 5]),
+  );
+
+  const toggleIndex = (idx: number) => {
+    setOpenIndices((prev) => {
+      const next = new Set(prev);
+      if (next.has(idx)) next.delete(idx);
+      else next.add(idx);
+      return next;
+    });
+  };
 
   const faqs = [
     {
-      q: 'Are these views 100% safe for my YouTube channel and monetization?',
-      a: 'Yes, 100%. We run official in-feed Google Video Discovery ads directly through our agency Google Ads MCC account. Because Alphabet owns both YouTube and Google Ads, this is the exact promotional mechanism used by major studios, record labels, and verified brands. It carries zero strike or demonetization risk.',
+      q: 'Are these views safe for my channel and monetization?',
+      a: 'Campaigns run as official Google Ads in-feed video discovery ads, the same promotion tool used by brands, labels, and studios. Views come from real people who choose to click your video; there are no bots or click farms. No tactic can be guaranteed against future policy changes, so I keep campaigns within Google Ads and YouTube policies, and you can watch every metric live in your own YouTube Studio.',
     },
     {
       q: 'Will this hurt my audience retention or watch time percentage?',
@@ -66,7 +77,7 @@ export default function FaqSection() {
 
         <div className="max-w-3xl mx-auto space-y-4">
           {faqs.map((faq, idx) => {
-            const isOpen = openIndex === idx;
+            const isOpen = openIndices.has(idx);
             return (
               <div
                 key={idx}
@@ -77,7 +88,7 @@ export default function FaqSection() {
                 }`}
               >
                 <button
-                  onClick={() => setOpenIndex(isOpen ? null : idx)}
+                  onClick={() => toggleIndex(idx)}
                   aria-expanded={isOpen}
                   aria-controls={`faq-panel-${idx}`}
                   className="w-full text-left p-6 flex items-center justify-between gap-4"

@@ -1,24 +1,13 @@
 'use client';
 
 import React, { useState } from 'react';
-import { Activity, Play, Eye, Clock, ShieldCheck, Flame } from 'lucide-react';
+import { Activity, Play, Eye, Clock } from 'lucide-react';
 
 export default function StudioMockup() {
   const [activeTab, setActiveTab] = useState<'overview' | 'reach' | 'retention'>('overview');
 
   return (
     <div className="relative group">
-      {/* Floating algorithmic badge */}
-      <div className="absolute -top-4 -right-2 sm:-right-4 z-20 flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0E1422]/90 border border-emerald-500/40 text-emerald-400 font-mono text-xs shadow-xl backdrop-blur-md animate-bounce-slow">
-        <Flame className="w-3.5 h-3.5 text-emerald-400 fill-emerald-400" />
-        <span>Algorithmic Signal: +153.2%</span>
-      </div>
-
-      <div className="absolute -bottom-4 -left-2 sm:-left-4 z-20 hidden sm:flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0E1422]/90 border border-[#FF4229]/40 text-[#FFA58A] font-mono text-xs shadow-xl backdrop-blur-md">
-        <ShieldCheck className="w-4 h-4 text-[#FF4229]" />
-        <span>Monetization-safe traffic method</span>
-      </div>
-
       {/* Main Glass Dashboard */}
       <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-[#151C2C]/90 to-[#0A0E17]/95 p-5 sm:p-6 shadow-[0_30px_70px_-15px_rgba(0,0,0,0.85)] backdrop-blur-2xl transition-all duration-300 group-hover:border-white/20">
         {/* Window Chrome */}
@@ -30,7 +19,7 @@ export default function StudioMockup() {
           </div>
           <div className="flex items-center gap-2 text-xs font-mono text-slate-400">
             <Play className="w-3.5 h-3.5 text-[#FF4229] fill-[#FF4229]" />
-            <span>Case-study snapshot · illustrative</span>
+            <span>Example campaign</span>
           </div>
           <div className="flex items-center gap-1.5 text-[11px] font-mono text-slate-300 bg-white/5 px-2.5 py-1 rounded-full border border-white/15">
             <span>Example run</span>
@@ -49,7 +38,7 @@ export default function StudioMockup() {
               </p>
             </div>
             <span className="px-2 py-0.5 rounded bg-[#FF4229]/15 text-[#FF7A50] border border-[#FF4229]/30 text-[10px] font-mono font-bold whitespace-nowrap">
-              VERIFIED
+              EXAMPLE
             </span>
           </div>
         </div>
@@ -164,7 +153,7 @@ export default function StudioMockup() {
         {/* Source attribution footer */}
         <div className="mt-3 pt-3 border-t border-white/5 flex items-center justify-between text-[11px] font-mono text-slate-400">
           <span>Traffic: 100% In-Feed Google Ads</span>
-          <span className="text-emerald-400 font-semibold">Retention Verified</span>
+          <span className="text-slate-400">Example data</span>
         </div>
       </div>
     </div>

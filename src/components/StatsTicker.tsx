@@ -20,8 +20,8 @@ export default function StatsTicker() {
       glow: 'border-[#FF4229]/20 hover:border-[#FF4229]/40',
     },
     {
-      number: '100%',
-      label: 'Real, Organic-Matched Traffic',
+      number: 'Real viewers',
+      label: 'from Google Ads, matched to your niche',
       icon: Shield,
       color: 'text-white',
       glow: 'border-white/10 hover:border-white/25',

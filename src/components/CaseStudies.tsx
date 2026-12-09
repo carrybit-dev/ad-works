@@ -63,7 +63,7 @@ export default function CaseStudies({ onOpenBooking }: CaseStudiesProps) {
             Before / After on <span className="bg-gradient-to-r from-white via-slate-100 to-[#FF8A66] bg-clip-text text-transparent">Every Metric That Counts.</span>
           </h2>
           <p className="text-sm sm:text-base text-slate-300">
-            Unedited metrics pulled straight from real YouTube Studio dashboards — verified views and likes before and after each campaign ran.
+            Before/after screenshots from YouTube Studio showing views and likes before and after each campaign ran.
           </p>
         </div>
 
@@ -105,7 +105,7 @@ export default function CaseStudies({ onOpenBooking }: CaseStudiesProps) {
               >
                 <Image
                   src={c.img}
-                  alt={`${c.t} proof`}
+                  alt={`YouTube Studio before/after for ${c.t}`}
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   className="object-cover object-top transition-transform duration-500 group-hover:scale-105"

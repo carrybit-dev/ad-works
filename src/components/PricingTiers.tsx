@@ -24,7 +24,7 @@ export default function PricingTiers({ onOpenBooking }: PricingTiersProps) {
         '3-Day Rapid Delivery Window',
         'Single YouTube Video Focus',
         'Niche Keyword & Placement Targeting',
-        '100% Monetization & AdSense Safe',
+        'Google Ads policy-compliant',
       ],
       popular: false,
       buttonText: `Select Starter ($${billingMode === 'single' ? 20 : 16})`,
@@ -181,6 +181,13 @@ export default function PricingTiers({ onOpenBooking }: PricingTiersProps) {
               </div>
             </div>
           ))}
+        </div>
+
+        {/* Not sure which plan? */}
+        <div className="mt-10 text-center">
+          <p className="text-sm sm:text-base text-slate-300">
+            Not sure which? Send your link, I&apos;ll recommend one in 12–24h.
+          </p>
         </div>
 
         {/* Booking protection — trust strip, grounded in /refund policy */}

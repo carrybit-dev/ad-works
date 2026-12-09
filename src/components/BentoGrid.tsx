@@ -15,10 +15,10 @@ export default function BentoGrid() {
   ];
 
   const geoData = {
-    us: { name: 'United States', share: '48%', quality: 'Tier 1 Highest AdSense RPM', cpm: '$12-$28' },
-    uk: { name: 'United Kingdom', share: '24%', quality: 'High Purchasing Affinity', cpm: '$10-$22' },
-    ca: { name: 'Canada', share: '16%', quality: 'High Search Session Duration', cpm: '$11-$24' },
-    global: { name: 'Worldwide / EU', share: '12%', quality: 'Broad Audience Scaler', cpm: '$6-$15' },
+    us: { name: 'United States', share: '48%', quality: 'Tier 1 Highest AdSense RPM' },
+    uk: { name: 'United Kingdom', share: '24%', quality: 'High Purchasing Affinity' },
+    ca: { name: 'Canada', share: '16%', quality: 'High Search Session Duration' },
+    global: { name: 'Worldwide / EU', share: '12%', quality: 'Broad Audience Scaler' },
   };
 
   return (
@@ -28,10 +28,10 @@ export default function BentoGrid() {
         <div className="text-center max-w-2xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 font-mono text-xs mb-4">
             <Terminal className="w-3.5 h-3.5" />
-            <span>02 · ENTERPRISE GOOGLE ADS ARCHITECTURE</span>
+            <span>02 · BUILT ON GOOGLE ADS</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
-            The Algorithmic <span className="bg-gradient-to-r from-cyan-300 via-white to-cyan-500 bg-clip-text text-transparent">Bento Engine</span>
+            How Your <span className="bg-gradient-to-r from-cyan-300 via-white to-cyan-500 bg-clip-text text-transparent">Campaign Works</span>
           </h2>
           <p className="text-sm sm:text-base text-slate-300">
             Engineered exclusively for YouTube creators who care about long-term channel authority, monetization safety, and real subscriber retention.
@@ -131,12 +131,12 @@ export default function BentoGrid() {
                 <span className={`text-2xl font-black font-mono ${
                   retentionMode === 'ads' ? 'text-emerald-400' : 'text-rose-400'
                 }`}>
-                  {retentionMode === 'ads' ? '62.4%' : '3.8% (Instant Bounce)'}
+                  {retentionMode === 'ads' ? 'Varies by video' : '3.8% (Instant Bounce)'}
                 </span>
               </div>
               <p className="text-xs text-slate-300">
                 {retentionMode === 'ads'
-                  ? '✓ Viewers watch 5+ minutes, leaving real likes, triggering YouTube’s Suggested Video recommendation pipeline.'
+                  ? 'Average watch time varies by video. Every client gets a before/after Studio audit.'
                   : '⚠ Automated bot scripts drop off within 8 seconds, causing YouTube to suppress the upload entirely.'}
               </p>
             </div>
@@ -220,10 +220,9 @@ export default function BentoGrid() {
                   {geoData[selectedGeo].quality}
                 </div>
               </div>
-              <div className="sm:text-right">
-                <div className="text-xs font-mono text-slate-400">Expected RPM Range</div>
-                <div className="text-lg font-black font-mono text-white">
-                  {geoData[selectedGeo].cpm}
+              <div className="sm:text-right sm:max-w-[220px]">
+                <div className="text-xs text-slate-400 leading-relaxed">
+                  Tier-1 countries typically earn higher RPM (varies by niche).
                 </div>
               </div>
             </div>
