@@ -1,0 +1,36 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": null,
+  "installCommand": null,
+  "outputDirectory": "site",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/promote-youtube-video",
+      "destination": "/packages",
+      "permanent": true
+    },
+    {
+      "source": "/youtube-promotion-service",
+      "destination": "/how-it-works",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-google-ads-youtube-promotion-works",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-pick-which-video-to-promote",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/refund",
+      "destination": "/refund-policy",
+      "permanent": true
+    }
+  ]
+}
